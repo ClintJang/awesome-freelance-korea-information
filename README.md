@@ -112,6 +112,7 @@
 - [제가 작성해본 계약서 참고용 셈플 3가지](https://github.com/ClintJang/awesome-freelance-korea-information/blob/master/freelance-contract-template.md)
 
 - [프리랜서 계약서 셈플 링크 1](https://jabbap.tistory.com/60)
+- [Client Close Kit](https://darweesh128-cmd.github.io/client-close-kit/) — Free browser NDA outline, SOW, invoice, and freelancer contract helpers (MIT, no signup)
 
 ## 개발자 수요
 > 잘하는 개발자는 정규직이나 프리랜서 개발자 나 모두 부족한(수요가 높은..) 것 같습니다.
